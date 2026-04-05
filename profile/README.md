@@ -2,7 +2,7 @@
 
 **Thought to execution, compressed.**
 
-Huginn Industries builds AI-leadyered software systems that tighten the path from intent to execution. Rather than aiming for general-purpose AI, Huginn focuses on practical, high-leverage use inside real software development workflows.
+Huginn Industries builds AI-layered software software systems that tighten the path from intent to execution. Rather than aiming for general-purpose AI, Huginn focuses on practical, high-leverage use inside real software development workflows.
 
 ## What Huginn Does
 
